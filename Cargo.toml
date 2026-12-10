@@ -7,6 +7,7 @@ keywords = ["cache", "caching", "cart", "eviction", "adaptive"]
 license = "MIT"
 authors = ["Frank Denis <github@pureftpd.org>"]
 categories = ["algorithms", "caching"]
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [badges]
 travis-ci = { repository = "jedisct1/rust-cart-cache" }
